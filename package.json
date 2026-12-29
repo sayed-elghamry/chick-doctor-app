@@ -1,0 +1,17 @@
+{
+  "name": "chick-doctor-app",
+  "version": "0.1.0",
+  "description": "لعبة الكتكوت الدكتور ٢ - مركز د. السيد الغمري (نسخة تجريبية)",
+  "scripts": {
+    "sync": "cap sync android",
+    "build:apk": "cap sync android && cd android && ./gradlew assembleDebug"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/core": "^8.6.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.2"
+  }
+}
