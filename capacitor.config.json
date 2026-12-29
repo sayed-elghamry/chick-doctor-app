@@ -1,5 +1,10 @@
 {
   "appId": "com.elghamry.chickdoctor",
   "appName": "الكتكوت الدكتور",
-  "webDir": "www"
+  "webDir": "www",
+  "server": {
+    "allowNavigation": [
+      "sayed-elghamry.github.io"
+    ]
+  }
 }
